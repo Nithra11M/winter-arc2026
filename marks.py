@@ -1,4 +1,8 @@
-# Part 1: input
+# Part 3: result
+print("Name:", name)
+print("Total:", total)
+print("Average:", average)
+print("Grade:", grade)# Part 1: input
 name = input("Your name: ")
 marks = []
 
